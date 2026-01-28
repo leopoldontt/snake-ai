@@ -1,0 +1,54 @@
+
+Rodolfo cecilio
+15:49
+https://claude.ai/download
+Rodolfo cecilio
+16:35
+imail.edu.vn
+https://gemini.google/students/?hl=pt-BR
+
+https://imail.edu.vn/mailbox -email edu para gemini
+birafsa@imail.edu.vn
+
+{
+  "mcpServers": {
+    "desktop-commander": {
+      "command": "npx",
+      "args": [
+        "-y", 
+        "@wonderwhy-er/desktop-commander"
+      ]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/[insira seu ID aqui]/Documents",
+        "/Users/[insira seu ID aqui]/Desktop", 
+        "/Users/[insira seu ID aqui]/Downloads"
+      ]
+    },
+    "sequential-thinking": {
+      "command": "npx",
+      "args": [
+        "-y", 
+        "@modelcontextprotocol/server-sequential-thinking"
+      ]
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y", 
+        "@modelcontextprotocol/server-memory"
+      ]
+    },
+    "puppeteer": {
+      "command": "npx",
+      "args": [
+        "-y", 
+        "@modelcontextprotocol/server-puppeteer"
+      ]
+    }
+  }
+}
